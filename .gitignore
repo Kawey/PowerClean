@@ -1,0 +1,26 @@
+# dependencies
+node_modules
+package-lock.json
+
+# next.js
+.next
+out
+
+# production
+build
+
+*.log
+
+# local env files
+.env
+.env.local
+
+# misc
+.DS_Store
+Thumbs.db
+PLAN.md
+INFO_TASK.md
+CLAUDE.md
+ARCHITECTURE.md
+AGENTS.md
+.claude/settings.local.json
